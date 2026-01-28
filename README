@@ -1,0 +1,21 @@
+# Network Configuration Automator (Python & Cisco)
+
+Automation tool designed to streamline network administration tasks, such as auditing, configuration backups, and real-time status reporting for Cisco IOS devices.
+
+## Key Features
+- **Remote Connection Management:** Secure SSH connectivity using the `Netmiko` library for multi-vendor compatibility (optimized for Cisco IOS).
+- **Automated Auditing:** Fetches critical system information (`show version`, `show ip interface brief`) and exports it to structured log files.
+- **Error Handling:** Robust implementation of `try-except` blocks to manage connection timeouts and authentication failures.
+- **Scalable Infrastructure:** Designed to be easily extended for multi-device management and bulk configuration deployments.
+
+## Technical Stack
+- **Language:** Python 3.x
+- **Core Library:** `Netmiko` (Paramiko-based SSH)
+- **Networking:** Cisco IOS, SSHv2, TCP/IP.
+
+## Setup & Execution
+1. Install dependencies:
+   `pip install netmiko`
+2. Update the `cisco_device` dictionary with your device's IP and credentials.
+3. Run the script:
+   `python network_auditor.py`
